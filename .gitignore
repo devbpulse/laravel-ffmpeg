@@ -5,3 +5,5 @@ vendor
 .phpunit.result.cache
 src/EncryptedHLSExporter.php
 .DS_Store
+config.bat
+node_modules
